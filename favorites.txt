@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 mint
 prppermint
 celery
+=======
+amadeus 
+fifth elemwnt 
+captain
+>>>>>>> movies
